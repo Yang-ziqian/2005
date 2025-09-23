@@ -6,5 +6,7 @@ int main (void)
 	printf("asdasdasdasd");
 	
 	sleep(1);
+
+	printf("傻了吧");
 	return 0;
 }
